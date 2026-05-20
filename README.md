@@ -1,16 +1,76 @@
-## Hi there 👋
+# Hi 👋, I'm Hardvi Bhatti
 
-<!--
-**BhattiHardvi/BhattiHardvi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Engineering Student | Semester 5  
+🤖 Aspiring AI/ML Engineer | 💻 Developer from India 🇮🇳
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🎓 Currently pursuing B.Tech in Computer Engineering
+- 📚 Studying in Semester 5
+- 🤖 Passionate about Artificial Intelligence & Machine Learning
+- 💡 Interested in AI, Data Science, Web Development & Software Development
+- 🌱 Continuously learning new technologies and improving coding skills
+- 🎯 Goal: Become a successful AI/ML Engineer
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+- C
+- Java
+- Python
+
+### 📚 Core Subjects
+- Data Structures
+- DBMS
+
+### 🗄️ Databases
+- SQL
+- MongoDB
+
+### 🌐 Web Development
+- Web Designing
+- Web Technology
+- HTML
+- CSS
+- Basic JavaScript
+
+---
+
+## 🤖 AI/ML Learning Journey
+Currently Learning:
+- NumPy
+- Pandas
+- Machine Learning Basics
+- Data Analysis
+- Git & GitHub
+
+---
+
+## 📂 Projects
+- Student Grade Checker
+- Simple Calculator
+- Datatype Converter
+- Interactive Personal Data Collector
+- Static Web Pages using HTML & CSS
+
+---
+
+## 📈 Future Goals
+- Build Real AI/ML Projects
+- Learn Deep Learning
+- Contribute to Open Source
+- Become a Full Stack AI Engineer
+
+---
+
+## 📫 Connect With Me
+- GitHub: https://github.com/BhattiHardvi
+- LinkedIn: https://www.linkedin.com/in/hardvi-b-a13a44321/
+- Email: bhattihardvi06@gmail.com
+
+---
+
+⭐ “Learning Today, Building Tomorrow with AI.”
